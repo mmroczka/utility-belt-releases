@@ -4,6 +4,15 @@
         <title>Utility Belt</title>
         <item>
             <title>0.0.1</title>
+            <pubDate>Thu, 26 Nov 2026 02:39:55 -0500</pubDate>
+            <sparkle:version>202611260233</sparkle:version>
+            <sparkle:shortVersionString>0.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://raw.githubusercontent.com/mmroczka/utility-belt-releases/main/Utility-Belt-0.0.1-202611260233.zip" length="4804718" type="application/octet-stream" sparkle:edSignature="V78RKss5sZc1sbXnpIZh2KgBw5kFJoiJJfTczCNmzDr4Aam/uC3kLXGxe/aM/Rq30hAK1Kv80aNbNAMx6Mi2BA=="/>
+        </item>
+        <item>
+            <title>0.0.1</title>
             <pubDate>Thu, 26 Nov 2026 02:32:29 -0500</pubDate>
             <sparkle:version>202611260053</sparkle:version>
             <sparkle:shortVersionString>0.0.1</sparkle:shortVersionString>
